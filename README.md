@@ -82,22 +82,4 @@ GET /api/v1/products/reports/top-stock?limit=5
   "price": 799.00,
   "quantity": 25
 }
-
-## Validation
-- Product name required
-- Category required
-- Price > 0
-- Quantity >= 0
-- Invalid data returns structured HTTP 400 response
-- Missing product returns HTTP 404
-- POST returns HTTP 201
-- Successful DELETE returns HTTP 204
-
-## Viva Points
-1. Controller handles HTTP requests.
-2. Service contains business rules.
-3. Repository communicates with the database through JPA.
-4. Entity maps Java objects to the MySQL table.
-5. fetch() connects the JavaScript frontend to REST APIs.
-6. URLSearchParams safely creates encoded query parameters.
-7. DELETE handles 204 No Content without calling response.json().
+ 
