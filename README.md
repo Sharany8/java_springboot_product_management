@@ -57,3 +57,52 @@ src/
 │           │   └── style.css
 │           └── js/
 │               └── app.js
+
+## Project Structure
+src/main/java/com/example/productmanagement/
+- ProductManagementApplication.java
+- controller/ProductController.java
+- service/ProductService.java
+- repository/ProductRepository.java
+- model/Product.java
+- exception/GlobalExceptionHandler.java
+
+src/main/resources/
+- application.properties
+- static/index.html
+- static/css/style.css
+- static/js/app.js
+
+## MySQL Setup
+1. Install and start MySQL.
+2. The application creates the database `product_db` automatically if the MySQL user has permission.
+3. Open `src/main/resources/application.properties`.
+4. Change:
+   spring.datasource.username=root
+   spring.datasource.password=student
+
+## Run
+Using Maven:
+mvn clean spring-boot:run
+
+Or:
+mvn clean package
+java -jar target/product-management-system-1.0.0.jar
+
+Then open:
+https://java-springboot-product-management.onrender.com/
+
+## Screenshots
+
+![Screenshot 1](pictues/Screenshot%202026-12-03%20093506.png)
+
+![Screenshot 2](pictues/Screenshot%202026-12-03%20092853.png)
+
+![Screenshot 3](pictues/Screenshot%202026-12-03%20093506.png)
+
+
+
+
+
+
+
