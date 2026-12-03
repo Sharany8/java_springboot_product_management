@@ -18,56 +18,6 @@ A full-stack web-based application developed using Spring Boot 3 and MySQL to ef
 * **Database:** MySQL
 * **Build Tool:** Maven
 
-## System Architecture
- 
-Frontend (HTML5 + Bootstrap 5 + Vanilla JS)
-        │
-        │ fetch() / JSON
-        ▼
-ProductController (REST Layer)
-        │
-        ▼
-ProductService (Business Logic)
-        │
-        ▼
-ProductRepository (Spring Data JPA)
-        │
-        ▼
- \---main
-    +---java
-    |   \---com
-    |       \---example
-    |           \---productmanagement
-    |               |   ProductManagementApplication.java
-    |               |
-    |               +---controller
-    |               |       ProductController.java
-    |               |
-    |               +---exception
-    |               |       GlobalExceptionHandler.java
-    |               |
-    |               +---model
-    |               |       Product.java
-    |               |
-    |               +---repository
-    |               |       ProductRepository.java
-    |               |
-    |               \---service
-    |                       ProductService.java
-    |
-    \---resources
-        |   application.properties
-        |
-        \---static
-            |   index.html
-            |
-            +---css
-            |       style.css
-            |
-            \---js
-                    app.js
-
-             
 
 ## Project Structure
 src/main/java/com/example/productmanagement/
