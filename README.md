@@ -1,85 +1,59 @@
 # Product Management System
 
-Spring Boot Full-Stack Mini Project for AIET.
+A full-stack web-based application developed using Spring Boot 3 and MySQL to efficiently manage product inventory, CRUD operations, and stock reports. Built as a Mini Project for Alva's Institute of Engineering & Technology (AIET).
 
-## Technology
-- HTML5
-- CSS3
-- Bootstrap 5
-- Vanilla JavaScript Fetch API
-- Spring Boot 3
-- Spring Data JPA
-- MySQL
-- Maven
+## Key Features
+* **Add New Products:** Create and store new product entries with input validation.
+* **View All Products:** Display complete product inventory in a structured, responsive table.
+* **Update Existing Products:** Edit and update details of existing products seamlessly.
+* **Delete Products:** Remove obsolete or unwanted product records from the database.
+* **Search Product by ID:** Quickly retrieve details of a specific product.
+* **Inventory Reports:** Filter products by category and view top-stocked products.
+* **Global Exception Handling:** Centralized error handling (`GlobalExceptionHandler`) for clean API responses and validation messages.
+* **Responsive User Interface:** Built with Bootstrap 5 and Vanilla JavaScript using asynchronous `fetch()` API calls.
 
-## Architecture
-Frontend (HTML + Bootstrap + JavaScript)
-        |
-        | fetch() / JSON
-        v
-ProductController
-        |
-        v
-ProductService
-        |
-        v
-ProductRepository
-        |
-        v
-MySQL products table
+## Technologies Used
+* **Backend:** Java, Spring Boot 3, Spring Web (REST API), Spring Data JPA
+* **Frontend:** HTML5, CSS3, Bootstrap 5, Vanilla JavaScript (Fetch API)
+* **Database:** MySQL
+* **Build Tool:** Maven
 
-## Project Structure
-src/main/java/com/example/productmanagement/
-- ProductManagementApplication.java
-- controller/ProductController.java
-- service/ProductService.java
-- repository/ProductRepository.java
-- model/Product.java
-- exception/GlobalExceptionHandler.java
+## System Architecture
+```text
+Frontend (HTML5 + Bootstrap 5 + Vanilla JS)
+        │
+        │ fetch() / JSON
+        ▼
+ProductController (REST Layer)
+        │
+        ▼
+ProductService (Business Logic)
+        │
+        ▼
+ProductRepository (Spring Data JPA)
+        │
+        ▼
+MySQL (`product_db` -> `products` table)
 
-src/main/resources/
-- application.properties
-- static/index.html
-- static/css/style.css
-- static/js/app.js
-
-## MySQL Setup
-1. Install and start MySQL.
-2. The application creates the database `product_db` automatically if the MySQL user has permission.
-3. Open `src/main/resources/application.properties`.
-4. Change:
-   spring.datasource.username=root
-   spring.datasource.password=student
-
-## Run
-Using Maven:
-mvn clean spring-boot:run
-
-Or:
-mvn clean package
-java -jar target/product-management-system-1.0.0.jar
-
-Then open:
-http://localhost:8080/
-
-## REST API
-
-### CRUD
-GET    /api/v1/products
-GET    /api/v1/products/{id}
-POST   /api/v1/products
-PUT    /api/v1/products/{id}
-DELETE /api/v1/products/{id}
-
-### Reports
-GET /api/v1/products/reports/category?category=Electronics
-GET /api/v1/products/reports/top-stock?limit=5
-
-## Example POST JSON
-{
-  "productName": "Wireless Mouse",
-  "category": "Electronics",
-  "price": 799.00,
-  "quantity": 25
-}
- 
+src/
+├── main/
+│   ├── java/com/example/productmanagement/
+│   │   ├── ProductManagementApplication.java
+│   │   ├── controller/
+│   │   │   └── ProductController.java
+│   │   ├── service/
+│   │   │   └── ProductService.java
+│   │   ├── repository/
+│   │   │   └── ProductRepository.java
+│   │   ├── model/
+│   │   │   └── Product.java
+│   │   └── exception/
+│   │       └── GlobalExceptionHandler.java
+│   └── resources/
+│       ├── application.properties
+│       └── static/
+│           ├── index.html
+│           ├── css/
+│           │   └── style.css
+│           └── js/
+│               └── app.js

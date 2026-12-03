@@ -4,7 +4,10 @@ import jakarta.persistence.*;
 import jakarta.validation.constraints.DecimalMin;
 import jakarta.validation.constraints.Min;
 import jakarta.validation.constraints.NotBlank;
+<<<<<<< HEAD
+=======
 import jakarta.validation.constraints.Pattern;
+>>>>>>> d812505286e26748e3b78d6e5e373a9f6a615762
 import java.math.BigDecimal;
 
 @Entity
@@ -16,7 +19,10 @@ public class Product {
     private Long productId;
 
     @NotBlank(message = "Product name is required")
+<<<<<<< HEAD
+=======
     @Pattern(regexp = ".*[a-zA-Z].*", message = "Product name must contain at least one letter and cannot be numbers only")
+>>>>>>> d812505286e26748e3b78d6e5e373a9f6a615762
     @Column(nullable = false)
     private String productName;
 
@@ -41,4 +47,22 @@ public class Product {
         this.quantity = quantity;
     }
 
+<<<<<<< HEAD
+    public Long getProductId() { return productId; }
+    public void setProductId(Long productId) { this.productId = productId; }
+
+    public String getProductName() { return productName; }
+    public void setProductName(String productName) { this.productName = productName; }
+
+    public String getCategory() { return category; }
+    public void setCategory(String category) { this.category = category; }
+
+    public BigDecimal getPrice() { return price; }
+    public void setPrice(BigDecimal price) { this.price = price; }
+
+    public Integer getQuantity() { return quantity; }
+    public void setQuantity(Integer quantity) { this.quantity = quantity; }
+}
+=======
     // Keep your existing getters and setters below
+>>>>>>> d812505286e26748e3b78d6e5e373a9f6a615762
