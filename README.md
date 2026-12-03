@@ -19,7 +19,7 @@ A full-stack web-based application developed using Spring Boot 3 and MySQL to ef
 * **Build Tool:** Maven
 
 ## System Architecture
-```text
+ 
 Frontend (HTML5 + Bootstrap 5 + Vanilla JS)
         │
         │ fetch() / JSON
@@ -92,13 +92,15 @@ java -jar target/product-management-system-1.0.0.jar
 Then open:
 https://java-springboot-product-management.onrender.com/
 
+ 
+
 ## Screenshots
 
-![Screenshot 1](pictues/Screenshot%202026-12-03%20093506.png)
+![Screenshot 1](screenshots/screenshot1.png)
 
-![Screenshot 2](pictues/Screenshot%202026-12-03%20092853.png)
+![Screenshot 2](screenshots/screenshot2.png)
 
-![Screenshot 3](pictues/Screenshot%202026-12-03%20093506.png)
+![Screenshot 3](screenshots/screenshot3.png)
 
 
 
