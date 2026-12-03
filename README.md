@@ -33,30 +33,41 @@ ProductService (Business Logic)
 ProductRepository (Spring Data JPA)
         │
         ▼
-MySQL (`product_db` -> `products` table)
+ \---main
+    +---java
+    |   \---com
+    |       \---example
+    |           \---productmanagement
+    |               |   ProductManagementApplication.java
+    |               |
+    |               +---controller
+    |               |       ProductController.java
+    |               |
+    |               +---exception
+    |               |       GlobalExceptionHandler.java
+    |               |
+    |               +---model
+    |               |       Product.java
+    |               |
+    |               +---repository
+    |               |       ProductRepository.java
+    |               |
+    |               \---service
+    |                       ProductService.java
+    |
+    \---resources
+        |   application.properties
+        |
+        \---static
+            |   index.html
+            |
+            +---css
+            |       style.css
+            |
+            \---js
+                    app.js
 
-src/
-├── main/
-│   ├── java/com/example/productmanagement/
-│   │   ├── ProductManagementApplication.java
-│   │   ├── controller/
-│   │   │   └── ProductController.java
-│   │   ├── service/
-│   │   │   └── ProductService.java
-│   │   ├── repository/
-│   │   │   └── ProductRepository.java
-│   │   ├── model/
-│   │   │   └── Product.java
-│   │   └── exception/
-│   │       └── GlobalExceptionHandler.java
-│   └── resources/
-│       ├── application.properties
-│       └── static/
-│           ├── index.html
-│           ├── css/
-│           │   └── style.css
-│           └── js/
-│               └── app.js
+             
 
 ## Project Structure
 src/main/java/com/example/productmanagement/
